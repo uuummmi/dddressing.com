@@ -117,3 +117,4 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 20
 body.proxy-mode .proxy-only { display: block; }
 body.proxy-mode .key-only { display: none; }
 #keySlot label { margin-top: 10px; }
+body.proxy-mode #settings { display: none; }
